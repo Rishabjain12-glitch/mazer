@@ -71,7 +71,7 @@ function renderKpis({ analytics, orders, products }) {
         <div class="card kpi-card">
           <div class="card-body px-4 py-4">
             <div class="kpi-icon bg-light-${card.color}"><i class="bi bi-${card.icon}"></i></div>
-            <div class="min-w-0">
+            <div>
               <p class="kpi-label">${escapeHtml(card.label)}</p>
               <p class="kpi-value">${card.value}</p>
               <div>${card.footer}</div>
@@ -228,13 +228,9 @@ function renderRecentOrders(enrichedOrders) {
 function renderProfile(store) {
   const m = store.manager
   $('#store-profile').innerHTML = `
-    <div class="d-flex align-items-center">
-      ${avatar(m, 'xl')}
-      <div class="ms-3">
-        <h5 class="font-bold mb-1">${escapeHtml(store.name)}</h5>
-        <h6 class="text-muted mb-0">${escapeHtml(m.username)}</h6>
-      </div>
-    </div>`
+    <img class="store-mascot" src="assets/static/images/${escapeHtml(m.avatar)}" alt="${escapeHtml(m.name)}">
+    <h5 class="font-bold mb-1">${escapeHtml(store.name)}</h5>
+    <p class="text-muted mb-0">${escapeHtml(m.name)} · ${escapeHtml(m.username)}</p>`
 }
 
 function renderTopProducts(products) {

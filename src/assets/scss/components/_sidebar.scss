@@ -52,22 +52,25 @@
             height: 1.2rem;
         }
 
-        // Text + icon logo (replaces the Mazer image logo, and works in dark mode)
+        // Store-boy mark with the name underneath, centred in the sidebar.
+        // The name uses the emphasis colour so it reads in light and dark mode.
         .brand-logo {
             display: inline-flex;
+            flex-direction: column;
             align-items: center;
-            gap: .5rem;
+            gap: .35rem;
             font-size: 1.3rem;
             font-weight: 800;
             letter-spacing: -.02em;
             color: var(--bs-emphasis-color, #{$brand-ink});
             text-decoration: none;
 
-            .bi {
-                color: var(--bs-primary);
-                font-size: 1.5rem;
+            img.brand-mark {
+                width: 4.5rem;
+                height: 4.5rem;
+                border-radius: 50%;
+                box-shadow: 0 .35rem 1rem rgba(15, 118, 110, .25);
             }
-            .bi::before { vertical-align: -.15em; }
         }
     }
     .sidebar-toggler.x {

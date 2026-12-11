@@ -9,20 +9,26 @@
 }
 
 // ---- KPI cards ----------------------------------------------------
+// Icon on top, centred, with the label / value / trend centred below it.
 .kpi-card {
+    height: calc(100% - 2.2rem); // equal heights in a row (2.2rem = Mazer card margin)
+
     .card-body {
         display: flex;
+        flex-direction: column;
         align-items: center;
-        gap: 1rem;
+        justify-content: center;
+        text-align: center;
+        gap: .75rem;
     }
     .kpi-icon {
         flex-shrink: 0;
-        width: 3rem;
-        height: 3rem;
-        border-radius: .75rem;
+        width: 3.5rem;
+        height: 3.5rem;
+        border-radius: 50%;
         display: grid;
         place-items: center;
-        font-size: 1.4rem;
+        font-size: 1.6rem;
     }
     .kpi-label {
         font-size: .85rem;
@@ -30,14 +36,27 @@
         margin-bottom: .15rem;
     }
     .kpi-value {
-        font-size: 1.35rem;
+        font-size: 1.5rem;
         font-weight: 800;
-        margin-bottom: 0;
+        margin-bottom: .1rem;
         white-space: nowrap;
     }
     .kpi-trend {
         font-size: .8rem;
         font-weight: 600;
+    }
+}
+
+// ---- Store card (store-boy mascot) -----------------------------------
+.store-card {
+    text-align: center;
+
+    .store-mascot {
+        width: 6rem;
+        height: 6rem;
+        border-radius: 50%;
+        box-shadow: 0 .5rem 1.25rem rgba(15, 118, 110, .25);
+        margin-bottom: .75rem;
     }
 }
 

@@ -5,9 +5,9 @@
     "currency": "INR",
     "locale": "en-IN",
     "manager": {
-      "name": "Store Manager",
+      "name": "Store Boy",
       "username": "@storedesk",
-      "avatar": "faces/1.jpg"
+      "avatar": "logo/store-boy.svg"
     }
   },
   "analytics": {

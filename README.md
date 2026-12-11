@@ -93,7 +93,7 @@ src/assets/scss/pages/store.scss          styles for the three pages, including 
 | --- | --- |
 | `src/assets/scss/_variables.scss` | Added `$brand`, `$brand-accent`, `$brand-ink` tokens. `$primary`, primary tints, body background, headings, sidebar, auth and error page colours now derive from `$brand` instead of Mazer's hard-coded blue `#435ebe` |
 | `src/assets/scss/themes/dark/_variables-dark.scss` | Same for dark mode (primary text, subtle backgrounds, links, list-group active colour) |
-| `src/layouts/sidebar.html`, `components/_sidebar.scss` | Replaced the image logo with an icon + text logo that adapts to light/dark mode |
+| `src/layouts/sidebar.html`, `components/_sidebar.scss` | Replaced Mazer's logo with a centred StoreDesk logo: a store-boy mascot (`images/logo/store-boy.svg`, also used as the favicon and on the dashboard's store card) with the name underneath, readable in light and dark mode |
 | `src/sidebar-items.json` | New "Store" section (Dashboard, Orders, Products). Mazer's demo pages are kept under "Mazer UI Kit" |
 | `src/partials/footer.html`, `vite.config.js` | Branding and page title |
 | `package.json` | `mock-api` script and `json-server` dev dependency |
@@ -155,6 +155,7 @@ config.js  ──►  api.js  ──►  helpers.enrichOrders()  ──►  page
 - **Dark mode:** Mazer's toggle is kept. A `MutationObserver` watches the `data-bs-theme` attribute and updates the
   ApexCharts text and grid colours when the theme changes. `store.scss` lightens the teal outlines and progress
   tracks so they stay readable on dark backgrounds.
+- **Centred cards:** each KPI card shows its icon centred above the label, value and trend. The store card centres the mascot above the store name.
 - **Layouts:**
   - Dashboard: KPI cards are 1 column on phones, 2 on tablets and 4 on large screens (`col-12 col-sm-6 col-xxl-3`).
   - Orders: on phones the date moves under the order ID, and the Items and Payment columns are hidden (`.hide-sm`), so the table stays readable.

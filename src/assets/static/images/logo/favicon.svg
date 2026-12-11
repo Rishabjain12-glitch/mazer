@@ -1,1 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 34" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2" xmlns:v="https://vecta.io/nano"><path d="M3 27.472c0 4.409 6.18 5.552 13.5 5.552 7.281 0 13.5-1.103 13.5-5.513s-6.179-5.552-13.5-5.552c-7.281 0-13.5 1.103-13.5 5.513z" fill="#435ebe" fill-rule="nonzero"/><circle cx="16.5" cy="8.8" r="8.8" fill="#41bbdd"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title">
+  <title id="title">StoreDesk store boy</title>
+  <defs>
+    <clipPath id="badge"><circle cx="60" cy="60" r="60"/></clipPath>
+  </defs>
+  <g clip-path="url(#badge)">
+    <circle cx="60" cy="60" r="60" fill="#0f766e"/>
+    <circle cx="60" cy="60" r="52" fill="#14958a" opacity=".35"/>
+
+    <!-- shirt + apron -->
+    <path d="M18 124c2-24 18-36 42-36s40 12 42 36z" fill="#f59e0b"/>
+    <path d="M45 92h30l5 32H40z" fill="#ffffff"/>
+    <path d="M45 92l-6-3M75 92l6-3" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+    <rect x="53" y="104" width="14" height="9" rx="2" fill="none" stroke="#0f766e" stroke-width="2.5"/>
+
+    <!-- neck -->
+    <path d="M52 76h16v14c0 3-4 5-8 5s-8-2-8-5z" fill="#e8ad78"/>
+
+    <!-- ears -->
+    <circle cx="36" cy="60" r="5.5" fill="#f3bd8b"/>
+    <circle cx="84" cy="60" r="5.5" fill="#f3bd8b"/>
+
+    <!-- face -->
+    <ellipse cx="60" cy="58" rx="23" ry="24" fill="#f6c99b"/>
+
+    <!-- hair peeking under the cap -->
+    <path d="M37 52c1-6 4-9 8-10l-1 9c-2 1-4 2-7 1zM83 52c-1-6-4-9-8-10l1 9c2 1 4 2 7 1z" fill="#3b2a1f"/>
+    <path d="M44 44c4 3 9 4 14 2-2 4-6 6-11 5z" fill="#3b2a1f"/>
+
+    <!-- cap -->
+    <path d="M36 45c0-15 11-24 24-24s24 9 24 24z" fill="#0b5c55"/>
+    <path d="M34 44h52c0 4-3 6-7 6H41c-4 0-7-2-7-6z" fill="#08433e"/>
+    <circle cx="60" cy="33" r="5" fill="#f59e0b"/>
+    <polygon points="60.00,29.40 60.88,31.79 63.42,31.89 61.43,33.46 62.12,35.91 60.00,34.50 57.88,35.91 58.57,33.46 56.58,31.89 59.12,31.79" fill="#ffffff"/>
+
+    <!-- eyebrows, eyes -->
+    <path d="M47 55q4-3 8 0M65 55q4-3 8 0" stroke="#3b2a1f" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <circle cx="51" cy="61" r="3.2" fill="#2b1d14"/>
+    <circle cx="69" cy="61" r="3.2" fill="#2b1d14"/>
+    <circle cx="52.2" cy="59.8" r="1" fill="#fff"/>
+    <circle cx="70.2" cy="59.8" r="1" fill="#fff"/>
+
+    <!-- cheeks, nose, smile -->
+    <circle cx="45" cy="68" r="4" fill="#ef8f7d" opacity=".45"/>
+    <circle cx="75" cy="68" r="4" fill="#ef8f7d" opacity=".45"/>
+    <path d="M60 63v4" stroke="#d9925a" stroke-width="2" stroke-linecap="round"/>
+    <path d="M52 71q8 7 16 0" stroke="#2b1d14" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>
