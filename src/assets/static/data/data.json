@@ -1,0 +1,824 @@
+{
+  "store": {
+    "name": "StoreDesk",
+    "tagline": "Retail admin",
+    "currency": "INR",
+    "locale": "en-IN",
+    "manager": {
+      "name": "Store Manager",
+      "username": "@storedesk",
+      "avatar": "faces/1.jpg"
+    }
+  },
+  "analytics": {
+    "year": 2026,
+    "monthly": [
+      {
+        "month": "Jan",
+        "revenue": 182000,
+        "orders": 142
+      },
+      {
+        "month": "Feb",
+        "revenue": 165500,
+        "orders": 131
+      },
+      {
+        "month": "Mar",
+        "revenue": 201300,
+        "orders": 156
+      },
+      {
+        "month": "Apr",
+        "revenue": 215800,
+        "orders": 167
+      },
+      {
+        "month": "May",
+        "revenue": 198400,
+        "orders": 151
+      },
+      {
+        "month": "Jun",
+        "revenue": 240100,
+        "orders": 184
+      },
+      {
+        "month": "Jul",
+        "revenue": 262700,
+        "orders": 199
+      },
+      {
+        "month": "Aug",
+        "revenue": 251900,
+        "orders": 190
+      },
+      {
+        "month": "Sep",
+        "revenue": 276300,
+        "orders": 207
+      },
+      {
+        "month": "Oct",
+        "revenue": 301200,
+        "orders": 226
+      },
+      {
+        "month": "Nov",
+        "revenue": 338900,
+        "orders": 251
+      },
+      {
+        "month": "Dec",
+        "revenue": 312400,
+        "orders": 233
+      }
+    ],
+    "trafficSources": [
+      {
+        "source": "Organic search",
+        "visits": 4820
+      },
+      {
+        "source": "Social media",
+        "visits": 3110
+      },
+      {
+        "source": "Direct",
+        "visits": 2240
+      },
+      {
+        "source": "Email",
+        "visits": 980
+      }
+    ]
+  },
+  "products": [
+    {
+      "id": "P-101",
+      "name": "Wireless Earbuds Pro",
+      "sku": "SKU-101-EL",
+      "category": "Electronics",
+      "price": 2499,
+      "stock": 34,
+      "reorderLevel": 10,
+      "unitsSold": 412,
+      "rating": 4.4
+    },
+    {
+      "id": "P-102",
+      "name": "Smart Fitness Band",
+      "sku": "SKU-102-EL",
+      "category": "Electronics",
+      "price": 1799,
+      "stock": 8,
+      "reorderLevel": 10,
+      "unitsSold": 388,
+      "rating": 4.1
+    },
+    {
+      "id": "P-103",
+      "name": "USB-C Fast Charger 30W",
+      "sku": "SKU-103-EL",
+      "category": "Electronics",
+      "price": 899,
+      "stock": 120,
+      "reorderLevel": 25,
+      "unitsSold": 640,
+      "rating": 4.5
+    },
+    {
+      "id": "P-104",
+      "name": "Cotton Crew T-Shirt",
+      "sku": "SKU-104-FA",
+      "category": "Fashion",
+      "price": 499,
+      "stock": 210,
+      "reorderLevel": 40,
+      "unitsSold": 905,
+      "rating": 4.2
+    },
+    {
+      "id": "P-105",
+      "name": "Denim Jacket",
+      "sku": "SKU-105-FA",
+      "category": "Fashion",
+      "price": 1899,
+      "stock": 6,
+      "reorderLevel": 12,
+      "unitsSold": 176,
+      "rating": 4.6
+    },
+    {
+      "id": "P-106",
+      "name": "Running Shoes",
+      "sku": "SKU-106-FA",
+      "category": "Fashion",
+      "price": 2999,
+      "stock": 22,
+      "reorderLevel": 15,
+      "unitsSold": 251,
+      "rating": 4.3
+    },
+    {
+      "id": "P-107",
+      "name": "Ceramic Coffee Mug Set",
+      "sku": "SKU-107-HO",
+      "category": "Home & Kitchen",
+      "price": 649,
+      "stock": 58,
+      "reorderLevel": 20,
+      "unitsSold": 330,
+      "rating": 4.7
+    },
+    {
+      "id": "P-108",
+      "name": "Non-stick Frying Pan",
+      "sku": "SKU-108-HO",
+      "category": "Home & Kitchen",
+      "price": 1199,
+      "stock": 4,
+      "reorderLevel": 10,
+      "unitsSold": 214,
+      "rating": 4.0
+    },
+    {
+      "id": "P-109",
+      "name": "LED Desk Lamp",
+      "sku": "SKU-109-HO",
+      "category": "Home & Kitchen",
+      "price": 1349,
+      "stock": 41,
+      "reorderLevel": 15,
+      "unitsSold": 198,
+      "rating": 4.4
+    },
+    {
+      "id": "P-110",
+      "name": "Notebook Pack (5)",
+      "sku": "SKU-110-ST",
+      "category": "Stationery",
+      "price": 299,
+      "stock": 300,
+      "reorderLevel": 50,
+      "unitsSold": 1120,
+      "rating": 4.5
+    },
+    {
+      "id": "P-111",
+      "name": "Gel Pen Set",
+      "sku": "SKU-111-ST",
+      "category": "Stationery",
+      "price": 199,
+      "stock": 12,
+      "reorderLevel": 30,
+      "unitsSold": 860,
+      "rating": 4.1
+    },
+    {
+      "id": "P-112",
+      "name": "Yoga Mat",
+      "sku": "SKU-112-SP",
+      "category": "Sports",
+      "price": 999,
+      "stock": 37,
+      "reorderLevel": 10,
+      "unitsSold": 287,
+      "rating": 4.6
+    }
+  ],
+  "customers": [
+    {
+      "id": "C-01",
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma@example.com",
+      "city": "Pune",
+      "avatar": "faces/1.jpg"
+    },
+    {
+      "id": "C-02",
+      "name": "Priya Nair",
+      "email": "priya.nair@example.com",
+      "city": "Kochi",
+      "avatar": "faces/2.jpg"
+    },
+    {
+      "id": "C-03",
+      "name": "Rohan Mehta",
+      "email": "rohan.mehta@example.com",
+      "city": "Mumbai",
+      "avatar": "faces/3.jpg"
+    },
+    {
+      "id": "C-04",
+      "name": "Ananya Iyer",
+      "email": "ananya.iyer@example.com",
+      "city": "Chennai",
+      "avatar": "faces/4.jpg"
+    },
+    {
+      "id": "C-05",
+      "name": "Kabir Singh",
+      "email": "kabir.singh@example.com",
+      "city": "Delhi",
+      "avatar": "faces/5.jpg"
+    },
+    {
+      "id": "C-06",
+      "name": "Meera Joshi",
+      "email": "meera.joshi@example.com",
+      "city": "Jaipur",
+      "avatar": "faces/6.jpg"
+    },
+    {
+      "id": "C-07",
+      "name": "Vikram Rao",
+      "email": "vikram.rao@example.com",
+      "city": "Hyderabad",
+      "avatar": "faces/7.jpg"
+    },
+    {
+      "id": "C-08",
+      "name": "Sneha Das",
+      "email": "sneha.das@example.com",
+      "city": "Kolkata",
+      "avatar": "faces/8.jpg"
+    },
+    {
+      "id": "C-09",
+      "name": "Arjun Patel",
+      "email": "arjun.patel@example.com",
+      "city": "Ahmedabad",
+      "avatar": null
+    },
+    {
+      "id": "C-10",
+      "name": "Isha Kapoor",
+      "email": "isha.kapoor@example.com",
+      "city": "Chandigarh",
+      "avatar": null
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-1080",
+      "customerId": "C-09",
+      "date": "2026-12-08",
+      "items": [
+        {
+          "productId": "P-103",
+          "qty": 1
+        },
+        {
+          "productId": "P-107",
+          "qty": 1
+        }
+      ],
+      "status": "Pending",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": "ORD-1079",
+      "customerId": "C-01",
+      "date": "2026-12-07",
+      "items": [
+        {
+          "productId": "P-110",
+          "qty": 3
+        },
+        {
+          "productId": "P-101",
+          "qty": 1
+        }
+      ],
+      "status": "Pending",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": "ORD-1078",
+      "customerId": "C-09",
+      "date": "2026-12-06",
+      "items": [
+        {
+          "productId": "P-107",
+          "qty": 1
+        },
+        {
+          "productId": "P-102",
+          "qty": 1
+        }
+      ],
+      "status": "Processing",
+      "paymentMethod": "COD"
+    },
+    {
+      "id": "ORD-1077",
+      "customerId": "C-04",
+      "date": "2026-12-05",
+      "items": [
+        {
+          "productId": "P-110",
+          "qty": 1
+        }
+      ],
+      "status": "Processing",
+      "paymentMethod": "Net Banking"
+    },
+    {
+      "id": "ORD-1076",
+      "customerId": "C-07",
+      "date": "2026-12-03",
+      "items": [
+        {
+          "productId": "P-110",
+          "qty": 3
+        }
+      ],
+      "status": "Processing",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": "ORD-1075",
+      "customerId": "C-05",
+      "date": "2026-12-02",
+      "items": [
+        {
+          "productId": "P-101",
+          "qty": 3
+        }
+      ],
+      "status": "Shipped",
+      "paymentMethod": "COD"
+    },
+    {
+      "id": "ORD-1074",
+      "customerId": "C-09",
+      "date": "2026-12-01",
+      "items": [
+        {
+          "productId": "P-109",
+          "qty": 1
+        }
+      ],
+      "status": "Delivered",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": "ORD-1073",
+      "customerId": "C-06",
+      "date": "2026-11-30",
+      "items": [
+        {
+          "productId": "P-110",
+          "qty": 3
+        }
+      ],
+      "status": "Shipped",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": "ORD-1072",
+      "customerId": "C-09",
+      "date": "2026-11-28",
+      "items": [
+        {
+          "productId": "P-112",
+          "qty": 1
+        },
+        {
+          "productId": "P-102",
+          "qty": 3
+        },
+        {
+          "productId": "P-110",
+          "qty": 1
+        }
+      ],
+      "status": "Cancelled",
+      "paymentMethod": "COD"
+    },
+    {
+      "id": "ORD-1071",
+      "customerId": "C-04",
+      "date": "2026-11-27",
+      "items": [
+        {
+          "productId": "P-108",
+          "qty": 2
+        },
+        {
+          "productId": "P-110",
+          "qty": 1
+        }
+      ],
+      "status": "Delivered",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": "ORD-1070",
+      "customerId": "C-09",
+      "date": "2026-11-26",
+      "items": [
+        {
+          "productId": "P-102",
+          "qty": 3
+        }
+      ],
+      "status": "Delivered",
+      "paymentMethod": "COD"
+    },
+    {
+      "id": "ORD-1069",
+      "customerId": "C-02",
+      "date": "2026-11-25",
+      "items": [
+        {
+          "productId": "P-112",
+          "qty": 1
+        },
+        {
+          "productId": "P-108",
+          "qty": 3
+        }
+      ],
+      "status": "Delivered",
+      "paymentMethod": "Net Banking"
+    },
+    {
+      "id": "ORD-1068",
+      "customerId": "C-01",
+      "date": "2026-11-23",
+      "items": [
+        {
+          "productId": "P-103",
+          "qty": 1
+        },
+        {
+          "productId": "P-106",
+          "qty": 2
+        }
+      ],
+      "status": "Delivered",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": "ORD-1067",
+      "customerId": "C-02",
+      "date": "2026-11-22",
+      "items": [
+        {
+          "productId": "P-110",
+          "qty": 1
+        },
+        {
+          "productId": "P-106",
+          "qty": 3
+        },
+        {
+          "productId": "P-111",
+          "qty": 2
+        }
+      ],
+      "status": "Delivered",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": "ORD-1066",
+      "customerId": "C-10",
+      "date": "2026-11-21",
+      "items": [
+        {
+          "productId": "P-108",
+          "qty": 1
+        },
+        {
+          "productId": "P-111",
+          "qty": 1
+        }
+      ],
+      "status": "Delivered",
+      "paymentMethod": "COD"
+    },
+    {
+      "id": "ORD-1065",
+      "customerId": "C-06",
+      "date": "2026-11-20",
+      "items": [
+        {
+          "productId": "P-112",
+          "qty": 1
+        },
+        {
+          "productId": "P-107",
+          "qty": 1
+        }
+      ],
+      "status": "Delivered",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": "ORD-1064",
+      "customerId": "C-07",
+      "date": "2026-11-18",
+      "items": [
+        {
+          "productId": "P-102",
+          "qty": 1
+        },
+        {
+          "productId": "P-108",
+          "qty": 1
+        },
+        {
+          "productId": "P-101",
+          "qty": 1
+        }
+      ],
+      "status": "Delivered",
+      "paymentMethod": "COD"
+    },
+    {
+      "id": "ORD-1063",
+      "customerId": "C-05",
+      "date": "2026-11-17",
+      "items": [
+        {
+          "productId": "P-102",
+          "qty": 2
+        },
+        {
+          "productId": "P-103",
+          "qty": 2
+        }
+      ],
+      "status": "Cancelled",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": "ORD-1062",
+      "customerId": "C-04",
+      "date": "2026-11-16",
+      "items": [
+        {
+          "productId": "P-109",
+          "qty": 2
+        },
+        {
+          "productId": "P-105",
+          "qty": 1
+        }
+      ],
+      "status": "Delivered",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": "ORD-1061",
+      "customerId": "C-04",
+      "date": "2026-11-15",
+      "items": [
+        {
+          "productId": "P-103",
+          "qty": 1
+        }
+      ],
+      "status": "Delivered",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": "ORD-1060",
+      "customerId": "C-03",
+      "date": "2026-11-13",
+      "items": [
+        {
+          "productId": "P-110",
+          "qty": 1
+        },
+        {
+          "productId": "P-103",
+          "qty": 1
+        }
+      ],
+      "status": "Delivered",
+      "paymentMethod": "COD"
+    },
+    {
+      "id": "ORD-1059",
+      "customerId": "C-08",
+      "date": "2026-11-12",
+      "items": [
+        {
+          "productId": "P-106",
+          "qty": 1
+        },
+        {
+          "productId": "P-110",
+          "qty": 1
+        },
+        {
+          "productId": "P-111",
+          "qty": 3
+        }
+      ],
+      "status": "Delivered",
+      "paymentMethod": "Net Banking"
+    },
+    {
+      "id": "ORD-1058",
+      "customerId": "C-07",
+      "date": "2026-11-11",
+      "items": [
+        {
+          "productId": "P-107",
+          "qty": 2
+        },
+        {
+          "productId": "P-112",
+          "qty": 1
+        }
+      ],
+      "status": "Delivered",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": "ORD-1057",
+      "customerId": "C-03",
+      "date": "2026-11-10",
+      "items": [
+        {
+          "productId": "P-102",
+          "qty": 1
+        }
+      ],
+      "status": "Delivered",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": "ORD-1056",
+      "customerId": "C-09",
+      "date": "2026-11-08",
+      "items": [
+        {
+          "productId": "P-110",
+          "qty": 1
+        },
+        {
+          "productId": "P-101",
+          "qty": 1
+        }
+      ],
+      "status": "Delivered",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": "ORD-1055",
+      "customerId": "C-03",
+      "date": "2026-11-07",
+      "items": [
+        {
+          "productId": "P-110",
+          "qty": 1
+        },
+        {
+          "productId": "P-101",
+          "qty": 1
+        }
+      ],
+      "status": "Delivered",
+      "paymentMethod": "Card"
+    },
+    {
+      "id": "ORD-1054",
+      "customerId": "C-08",
+      "date": "2026-11-06",
+      "items": [
+        {
+          "productId": "P-110",
+          "qty": 2
+        },
+        {
+          "productId": "P-106",
+          "qty": 1
+        }
+      ],
+      "status": "Delivered",
+      "paymentMethod": "COD"
+    },
+    {
+      "id": "ORD-1053",
+      "customerId": "C-06",
+      "date": "2026-11-05",
+      "items": [
+        {
+          "productId": "P-108",
+          "qty": 1
+        },
+        {
+          "productId": "P-105",
+          "qty": 1
+        }
+      ],
+      "status": "Delivered",
+      "paymentMethod": "Card"
+    },
+    {
+      "id": "ORD-1052",
+      "customerId": "C-09",
+      "date": "2026-11-03",
+      "items": [
+        {
+          "productId": "P-112",
+          "qty": 3
+        },
+        {
+          "productId": "P-103",
+          "qty": 1
+        }
+      ],
+      "status": "Delivered",
+      "paymentMethod": "Card"
+    },
+    {
+      "id": "ORD-1051",
+      "customerId": "C-09",
+      "date": "2026-11-02",
+      "items": [
+        {
+          "productId": "P-112",
+          "qty": 3
+        }
+      ],
+      "status": "Delivered",
+      "paymentMethod": "Card"
+    },
+    {
+      "id": "ORD-1050",
+      "customerId": "C-06",
+      "date": "2026-11-01",
+      "items": [
+        {
+          "productId": "P-112",
+          "qty": 1
+        }
+      ],
+      "status": "Cancelled",
+      "paymentMethod": "UPI"
+    },
+    {
+      "id": "ORD-1049",
+      "customerId": "C-04",
+      "date": "2026-10-31",
+      "items": [
+        {
+          "productId": "P-104",
+          "qty": 3
+        },
+        {
+          "productId": "P-109",
+          "qty": 3
+        }
+      ],
+      "status": "Delivered",
+      "paymentMethod": "Net Banking"
+    }
+  ]
+}
