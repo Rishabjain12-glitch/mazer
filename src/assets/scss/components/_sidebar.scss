@@ -51,6 +51,24 @@
         img {
             height: 1.2rem;
         }
+
+        // Text + icon logo (replaces the Mazer image logo, and works in dark mode)
+        .brand-logo {
+            display: inline-flex;
+            align-items: center;
+            gap: .5rem;
+            font-size: 1.3rem;
+            font-weight: 800;
+            letter-spacing: -.02em;
+            color: var(--bs-emphasis-color, #{$brand-ink});
+            text-decoration: none;
+
+            .bi {
+                color: var(--bs-primary);
+                font-size: 1.5rem;
+            }
+            .bi::before { vertical-align: -.15em; }
+        }
     }
     .sidebar-toggler.x {
         position: absolute;

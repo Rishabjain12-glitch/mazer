@@ -11,12 +11,22 @@
 
 $dark-mode: false !default;
 
+// ---------------------------------------------------------------
+// StoreDesk brand tokens
+// Change these two values to re-skin the whole dashboard. Every
+// "primary" colour below (buttons, links, sidebar, alerts, charts
+// via CSS variables) is derived from $brand.
+// ---------------------------------------------------------------
+$brand:        #0f766e !default;   // teal 700 - white text passes AA on it
+$brand-accent: #d97706 !default;   // amber 600 - used for highlights
+$brand-ink:    #1f3b38 !default;   // dark teal-grey for headings / sidebar text
+
 
 // Mazer Variables
 @import "~bootstrap/scss/functions";
 
 $theme-colors-light: (
-  'primary': #ebf3ff,
+  'primary': tint-color($brand, 90%),
   'secondary': #E6EAEE,
   'success': #D2FFE8 ,
   'danger': #FFDEDE,
@@ -28,7 +38,7 @@ $theme-colors-light: (
 $alert-colors: (
     primary: (
         text-color: #fff,
-        background-color: #435ebe
+        background-color: $brand
     ),
     secondary: (
         text-color: #383d41,
@@ -95,7 +105,7 @@ $btn-colors: (
 //
 // Settings for the `<body>` element.
 
-$body-bg: #f2f7ff !default;
+$body-bg: #f3f7f6 !default;
 $body-color: #607080 !default;
 $body-text-align: null !default;
 
@@ -157,7 +167,7 @@ $colors: (
 ) !default;
 // scss-docs-end colors-map
 
-$primary:       $blue !default;
+$primary:       $brand !default;
 $secondary:     $gray-600 !default;
 $success:       $green !default;
 $info:          $cyan !default;
@@ -170,16 +180,16 @@ $dark:          $body-bg;
 // Mazer Variables
 
 $sidebar-bg: #fff !default;
-$sidebar-link-color: #25396f !default;
-$sidebar-link-hover-bg:         rgb(240, 241, 245) !default;
-$sidebar-link-hover-color:      #25396f !default;
+$sidebar-link-color: $brand-ink !default;
+$sidebar-link-hover-bg:         tint-color($brand, 92%) !default;
+$sidebar-link-hover-color:      $brand-ink !default;
 $sidebar-submenu-color:         $sidebar-link-color !default;
 $sidebar-submenu-hover-color:   $primary !default;
 
 // Pages
 $page-auth-bg:   $white !default;
-$page-auth-right-bg:   linear-gradient(90deg, #2d499d,#3f5491) !default;
-$page-error-bg:  #ebf3ff !default;
+$page-auth-right-bg:   linear-gradient(90deg, shade-color($brand, 20%), $brand) !default;
+$page-error-bg:  tint-color($brand, 90%) !default;
 
 // Divider
 $divider-bg:    #DFE3E7 !default;
@@ -189,7 +199,7 @@ $divider-text-bg: $white !default;
 $swal-popup-bg:                 $sidebar-bg;
 $swal-popup-color:              inherit;
 $swal-confirm-button-bg:        $primary;
-$swal-confirm-button-bg-hover:  #187de4;
+$swal-confirm-button-bg-hover:  shade-color($brand, 15%);
 
 // Layout Horizontal
 $horizontal-header-bg: $white !default;
@@ -328,7 +338,7 @@ $cyan-900: shade-color($cyan, 80%) !default;
 // fusv-enable
 
 
-$primary-text:            $blue-600 !default;
+$primary-text:            shade-color($brand, 20%) !default;
 $secondary-text:          $gray-600 !default;
 $success-text:            $green-600 !default;
 $info-text:               $cyan-700 !default;
@@ -337,7 +347,7 @@ $danger-text:             $red-600 !default;
 $light-text:              $gray-600 !default;
 $dark-text:               $gray-700 !default;
 
-$primary-bg-subtle:       $blue-100 !default;
+$primary-bg-subtle:       tint-color($brand, 85%) !default;
 $secondary-bg-subtle:     $gray-100 !default;
 $success-bg-subtle:       $green-100 !default;
 $info-bg-subtle:          $cyan-100 !default;
@@ -346,7 +356,7 @@ $danger-bg-subtle:        $red-100 !default;
 $light-bg-subtle:         mix($gray-100, $white) !default;
 $dark-bg-subtle:          $gray-400 !default;
 
-$primary-border-subtle:   $blue-200 !default;
+$primary-border-subtle:   tint-color($brand, 65%) !default;
 $secondary-border-subtle: $gray-200 !default;
 $success-border-subtle:   $green-200 !default;
 $info-border-subtle:      $cyan-200 !default;
@@ -643,7 +653,7 @@ $headings-font-family:        null !default;
 $headings-font-style:         null !default;
 $headings-font-weight:        700 !default;
 $headings-line-height:        1.2 !default;
-$headings-color:              #25396f !default;
+$headings-color:              $brand-ink !default;
 
 // scss-docs-start display-headings
 $display-font-sizes: (
