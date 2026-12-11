@@ -1,0 +1,82 @@
+{% set title = 'Products' %}
+{% set filename = 'products.html' %}
+
+{% extends 'src/layouts/master.html' %}
+
+{% block styles %}
+<link rel="stylesheet" href="assets/scss/pages/store.scss">
+{% endblock %}
+
+{% block content %}
+<div class="page-heading">
+    <div class="page-title">
+        <div class="row">
+            <div class="col-12 col-md-6 order-md-1 order-last">
+                <h3>Products</h3>
+                <p class="text-subtitle text-muted">Catalogue with live stock levels. Red bars are at or below the reorder level.</p>
+            </div>
+            <div class="col-12 col-md-6 order-md-2 order-first">
+                <nav aria-label="breadcrumb" class="breadcrumb-header float-start float-lg-end">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="index.html">Dashboard</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Products</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+    </div>
+
+    <div id="page-alert"></div>
+
+    <section class="section" id="products-section">
+        <div class="card">
+            <div class="card-body">
+                <div class="row g-2 align-items-center">
+                    <div class="col-12 col-lg-5">
+                        <div class="form-group position-relative has-icon-left mb-0">
+                            <input type="search" class="form-control" id="product-search"
+                                placeholder="Search by name or SKU…" aria-label="Search products">
+                            <div class="form-control-icon"><i class="bi bi-search"></i></div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3">
+                        <select class="form-select" id="product-sort" aria-label="Sort products">
+                            <option value="unitsSold">Best selling</option>
+                            <option value="priceAsc">Price: low to high</option>
+                            <option value="priceDesc">Price: high to low</option>
+                            <option value="stock">Lowest stock first</option>
+                            <option value="rating">Top rated</option>
+                        </select>
+                    </div>
+                    <div class="col-6 col-lg-4">
+                        <div class="form-check form-switch mb-0">
+                            <input class="form-check-input" type="checkbox" id="low-stock-only">
+                            <label class="form-check-label" for="low-stock-only">Only low stock</label>
+                        </div>
+                    </div>
+                </div>
+                <ul class="nav nav-pills mt-3 gap-1" id="category-tabs" role="tablist"></ul>
+            </div>
+        </div>
+
+        <p class="text-muted small" id="products-summary" aria-live="polite"></p>
+        <div class="row" id="product-grid">
+            {% for i in range(4) %}
+            <div class="col-12 col-sm-6 col-xl-4 col-xxl-3">
+                <div class="card product-card">
+                    <div class="card-body placeholder-glow">
+                        <div class="placeholder col-12 product-thumb mb-3"></div>
+                        <span class="placeholder col-8 mb-2"></span>
+                        <span class="placeholder col-5"></span>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </section>
+</div>
+{% endblock %}
+
+{% block js %}
+<script type="module" src="assets/static/js/pages/store-products.js"></script>
+{% endblock %}

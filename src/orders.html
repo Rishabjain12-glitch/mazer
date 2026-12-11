@@ -1,0 +1,110 @@
+{% set title = 'Orders' %}
+{% set filename = 'orders.html' %}
+
+{% extends 'src/layouts/master.html' %}
+
+{% block styles %}
+<link rel="stylesheet" href="assets/scss/pages/store.scss">
+{% endblock %}
+
+{% block content %}
+<div class="page-heading">
+    <div class="page-title">
+        <div class="row">
+            <div class="col-12 col-md-6 order-md-1 order-last">
+                <h3>Orders</h3>
+                <p class="text-subtitle text-muted">Search, filter and open any order to see what was bought.</p>
+            </div>
+            <div class="col-12 col-md-6 order-md-2 order-first">
+                <nav aria-label="breadcrumb" class="breadcrumb-header float-start float-lg-end">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="index.html">Dashboard</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Orders</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+    </div>
+
+    <div id="page-alert"></div>
+
+    <section class="section" id="orders-section">
+        <div class="card">
+            <div class="card-header pb-0">
+                <div class="status-pills mb-3" id="status-pills" role="group" aria-label="Filter by status"></div>
+                <div class="row g-2">
+                    <div class="col-12 col-md-6">
+                        <div class="form-group position-relative has-icon-left mb-0">
+                            <input type="search" class="form-control" id="order-search"
+                                placeholder="Search order ID, customer or city…" aria-label="Search orders">
+                            <div class="form-control-icon"><i class="bi bi-search"></i></div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <select class="form-select" id="payment-filter" aria-label="Payment method">
+                            <option value="All">All payments</option>
+                        </select>
+                    </div>
+                    <div class="col-6 col-md-3">
+                        <select class="form-select" id="page-size" aria-label="Rows per page">
+                            <option value="5">5 per page</option>
+                            <option value="10" selected>10 per page</option>
+                            <option value="25">25 per page</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="card-body">
+                <div class="table-responsive">
+                    <table class="table table-hover table-orders">
+                        <thead>
+                            <tr>
+                                <th class="sortable" data-sort="id">Order <i class="bi bi-arrow-down-up"></i></th>
+                                <th class="sortable hide-sm" data-sort="date">Date <i class="bi bi-arrow-down-up"></i></th>
+                                <th>Customer</th>
+                                <th class="hide-sm">Items</th>
+                                <th class="hide-sm">Payment</th>
+                                <th class="sortable text-end" data-sort="total">Total <i class="bi bi-arrow-down-up"></i></th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="orders-body">
+                            {% for i in range(6) %}
+                            <tr class="placeholder-glow">
+                                {% for j in range(7) %}<td><span class="placeholder col-8"></span></td>{% endfor %}
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 mt-3">
+                    <p class="text-muted small mb-0" id="orders-summary" aria-live="polite"></p>
+                    <nav aria-label="Orders pages">
+                        <ul class="pagination pagination-primary mb-0" id="orders-pagination"></ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<!-- Order details: filled in by store-orders.js -->
+<div class="modal fade" id="order-modal" tabindex="-1" aria-labelledby="order-modal-title" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="order-modal-title">Order</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body" id="order-modal-body"></div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-light-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block js %}
+<script type="module" src="assets/static/js/pages/store-orders.js"></script>
+{% endblock %}
