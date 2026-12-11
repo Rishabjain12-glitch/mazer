@@ -1,0 +1,143 @@
+// Styles for the StoreDesk pages (dashboard, orders, products).
+// Colours come from Bootstrap CSS variables where possible so the
+// light/dark toggle keeps working without extra rules.
+@import "../variables";
+
+.page-heading .page-subtitle {
+    color: var(--bs-secondary-color);
+    margin-bottom: 0;
+}
+
+// ---- KPI cards ----------------------------------------------------
+.kpi-card {
+    .card-body {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+    }
+    .kpi-icon {
+        flex-shrink: 0;
+        width: 3rem;
+        height: 3rem;
+        border-radius: .75rem;
+        display: grid;
+        place-items: center;
+        font-size: 1.4rem;
+    }
+    .kpi-label {
+        font-size: .85rem;
+        color: var(--bs-secondary-color);
+        margin-bottom: .15rem;
+    }
+    .kpi-value {
+        font-size: 1.35rem;
+        font-weight: 800;
+        margin-bottom: 0;
+        white-space: nowrap;
+    }
+    .kpi-trend {
+        font-size: .8rem;
+        font-weight: 600;
+    }
+}
+
+// ---- Tables ---------------------------------------------------------
+.status-badge {
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.order-id {
+    font-family: var(--bs-font-monospace);
+    font-size: .875rem;
+    font-weight: 600;
+}
+
+.table-orders {
+    td, th { vertical-align: middle; white-space: nowrap; }
+    tbody tr { cursor: pointer; }
+}
+
+th.sortable {
+    cursor: pointer;
+    user-select: none;
+    .bi { opacity: .35; font-size: .75rem; }
+    &.sorted .bi { opacity: 1; color: var(--bs-primary); }
+}
+
+// Small screens: hide less important columns instead of forcing a scroll.
+@media (max-width: 767.98px) {
+    .hide-sm { display: none; }
+}
+
+// ---- Status filter pills --------------------------------------------
+.status-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+
+    .btn {
+        border-radius: 2rem;
+        font-size: .85rem;
+    }
+    .count {
+        margin-left: .35rem;
+        opacity: .75;
+    }
+}
+
+// ---- Product list / grid -------------------------------------------
+.top-product + .top-product {
+    border-top: 1px solid var(--bs-border-color);
+}
+
+.product-card {
+    height: calc(100% - 2.2rem); // cards in a row line up; 2.2rem = Mazer card margin
+    transition: transform .15s ease, box-shadow .15s ease;
+
+    &:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 .5rem 1.25rem rgba(0, 0, 0, .08);
+    }
+    .product-thumb {
+        height: 120px;
+        border-radius: .75rem;
+        display: grid;
+        place-items: center;
+        font-size: 2.75rem;
+    }
+    .progress { height: .45rem; }
+}
+
+.rating {
+    color: $brand-accent;
+    font-size: .85rem;
+}
+
+// ---- Loading placeholders ------------------------------------------
+.chart-placeholder {
+    height: 300px;
+    border-radius: .5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .product-card { transition: none; &:hover { transform: none; } }
+}
+
+.min-w-0 { min-width: 0; }
+
+// ---- Dark mode touch-ups -------------------------------------------
+// The brand teal is dark, so outlines/links need a lighter tint on a dark
+// background to stay readable, and Mazer's light progress track is too bright.
+html[data-bs-theme="dark"] {
+    .btn-outline-primary {
+        --bs-btn-color: #{tint-color($brand, 45%)};
+        --bs-btn-border-color: #{tint-color($brand, 20%)};
+    }
+    .progress {
+        background-color: rgba(255, 255, 255, .1);
+    }
+    .kpi-card a {
+        color: tint-color($brand, 45%);
+    }
+}
