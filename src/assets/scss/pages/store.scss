@@ -47,6 +47,22 @@
     }
 }
 
+// Mazer sizes every .bi icon to a fixed 1rem box and nudges the glyph down
+// (vertical-align: sub). For big icons inside a circle/tile that pushes the
+// glyph off-centre, so let these icons size to the glyph and sit dead centre.
+.kpi-icon .bi,
+.product-thumb .bi {
+    width: auto;
+    height: auto;
+    line-height: 1;
+    display: flex;
+
+    &::before {
+        vertical-align: 0;
+        line-height: 1;
+    }
+}
+
 // ---- Store card (store-boy mascot) -----------------------------------
 .store-card {
     text-align: center;
